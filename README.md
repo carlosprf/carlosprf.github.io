@@ -1,18 +1,20 @@
 # carlosprf.github.io
 
-Web personal de portfolio / CV — HTML, CSS y JavaScript vanilla, sin build step, lista para GitHub Pages.
+Blog personal y CV — Jekyll + CSS/JS vanilla, publicado con GitHub Pages. Para escribir un post, lee `ESCRIBIR-POSTS.md`.
 
 ## Estructura
 
+Blog con Jekyll (integrado en GitHub Pages, sin build manual).
+
 ```
 .
-├── index.html          # Contenido en español (por defecto) + atributos data-i18n
-├── css/styles.css       # Estilos, paleta, tema claro/oscuro, responsive
-├── js/content.js        # Traducciones al inglés (diccionario)
-├── js/main.js           # Toggle de idioma, tema, menú móvil, scroll reveal
-└── assets/
-    ├── images/profile.jpg
-    └── cv/Carlos-Perez-Rodenas-CV.pdf
+├── _config.yml          # Título, URL, plugins
+├── _layouts/            # default, post, page
+├── _posts/              # Un .md por post (AAAA-MM-DD-titulo.md)
+├── index.html           # Portada: intro + lista de posts
+├── sobre-mi.html        # Antigua web de CV (bilingüe ES/EN)
+├── css/ · js/ · assets/
+└── ESCRIBIR-POSTS.md    # Guía para publicar un post
 ```
 
 ## Cómo desplegar en GitHub Pages (cuenta `carlosprf`)

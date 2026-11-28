@@ -19,7 +19,7 @@
 
   /* ---------- Idioma (ES / EN) ---------- */
   const langToggle = document.getElementById("lang-toggle");
-  const langOptions = langToggle.querySelectorAll("[data-lang-option]");
+  const langOptions = langToggle ? langToggle.querySelectorAll("[data-lang-option]") : [];
   const i18nElements = document.querySelectorAll("[data-i18n]");
   const originalContent = new Map();
 
@@ -43,15 +43,18 @@
     });
   }
 
-  const storedLang = localStorage.getItem("lang") || "es";
-  if (storedLang === "en") applyLanguage("en");
+  // El selector de idioma solo existe en las páginas con lang_toggle: true
+  if (langToggle) {
+    const storedLang = localStorage.getItem("lang") || "es";
+    if (storedLang === "en") applyLanguage("en");
 
-  langToggle.addEventListener("click", function () {
-    const current = document.documentElement.getAttribute("lang") || "es";
-    const next = current === "es" ? "en" : "es";
-    applyLanguage(next);
-    localStorage.setItem("lang", next);
-  });
+    langToggle.addEventListener("click", function () {
+      const current = document.documentElement.getAttribute("lang") || "es";
+      const next = current === "es" ? "en" : "es";
+      applyLanguage(next);
+      localStorage.setItem("lang", next);
+    });
+  }
 
   /* ---------- Menú móvil ---------- */
   const navToggle = document.getElementById("nav-toggle");

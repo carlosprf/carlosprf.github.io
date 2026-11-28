@@ -1,136 +1,23 @@
-<!DOCTYPE html>
-<html lang="es">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Carlos Pérez Ródenas</title>
-<meta name="description" content="Carlos Pérez Ródenas — gestión de clientes, networking internacional e inteligencia artificial aplicada al trabajo diario.">
-<meta name="author" content="Carlos Pérez Ródenas">
+---
+layout: default
+title: Blog
+---
+<section class="wrap narrow home">
+  <h1 class="home-title">Carlos Pérez Ródenas</h1>
+  <p class="home-intro">
+    Trabajo en gestión de clientes y networking internacional desde Kuala Lumpur.
+    Aquí escribo sobre negocios internacionales, Malasia y cómo la IA cambia la forma de trabajar.
+    Más <a href="{{ '/sobre-mi/' | relative_url }}">sobre mí</a>.
+  </p>
 
-<!-- Open Graph -->
-<meta property="og:type" content="website">
-<meta property="og:title" content="Carlos Pérez Ródenas">
-<meta property="og:description" content="Gestión de clientes, networking internacional e inteligencia artificial aplicada al trabajo diario.">
-<meta property="og:image" content="assets/images/profile.jpg">
-<meta property="og:locale" content="es_ES">
-
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Carlos Pérez Ródenas">
-<meta name="twitter:description" content="Gestión de clientes, networking internacional e inteligencia artificial aplicada al trabajo diario.">
-<meta name="twitter:image" content="assets/images/profile.jpg">
-
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23161514'/%3E%3Ctext x='32' y='42' font-family='Helvetica,Arial,sans-serif' font-weight='700' font-size='26' fill='%23B5654A' text-anchor='middle'%3ECP%3C/text%3E%3C/svg%3E">
-
-<link rel="stylesheet" href="css/styles.css">
-</head>
-<body>
-
-<a class="skip-link" href="#contenido">Saltar al contenido</a>
-
-<header class="site-header">
-  <div class="wrap header-inner">
-    <a class="logo" href="#top" data-i18n="nav.logo">Carlos Pérez Ródenas</a>
-
-    <nav class="main-nav" id="main-nav" aria-label="Navegación principal">
-      <a href="#sobre-mi" data-i18n="nav.about">Sobre mí</a>
-      <a href="#contacto" data-i18n="nav.contact">Contacto</a>
-    </nav>
-
-    <div class="header-controls">
-      <button id="lang-toggle" class="pill-btn" type="button" aria-label="Cambiar idioma / Switch language">
-        <span data-lang-option="es" class="lang-active">ES</span> / <span data-lang-option="en">EN</span>
-      </button>
-      <button id="theme-toggle" class="icon-btn" type="button" aria-label="Cambiar tema claro/oscuro">
-        <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
-        <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1111.2 3 7 7 0 0021 12.8z"/></svg>
-      </button>
-      <button id="nav-toggle" class="icon-btn nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="main-nav">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
-      </button>
-    </div>
-  </div>
-</header>
-
-<main id="contenido">
-
-  <!-- HERO -->
-  <section class="hero" id="top">
-    <div class="wrap hero-inner">
-      <div class="hero-photo">
-        <img src="assets/images/profile.jpg" alt="Retrato de Carlos Pérez Ródenas" width="400" height="320" loading="eager">
-      </div>
-      <div class="hero-text">
-        <p class="eyebrow" data-i18n="hero.eyebrow">Kuala Lumpur</p>
-        <h1 data-i18n="hero.name">Carlos Pérez Ródenas</h1>
-        <p class="headline" data-i18n="hero.headline">Business Development · Mercados internacionales · Relaciones institucionales</p>
-        <p class="hero-goal" data-i18n="hero.goal">¿Buscas un profesional que conecte tu negocio con mercados internacionales? Hablemos.</p>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="assets/cv/Carlos-Perez-Rodenas-CV.pdf" download data-i18n="hero.cta.cv">Descargar CV</a>
-          <a class="btn btn-ghost" href="#contacto" data-i18n="hero.cta.contact">Contactar</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- CREDIBILIDAD -->
-  <section class="highlights">
-    <div class="wrap highlights-grid">
-      <div class="highlight-item reveal">
-        <p class="highlight-title" data-i18n="highlights.1.title">Invest in Spain</p>
-        <p class="highlight-desc" data-i18n="highlights.1.desc">Facilito reuniones y relaciones institucionales con grandes multinacionales malasias</p>
-      </div>
-      <div class="highlight-item reveal">
-        <p class="highlight-title" data-i18n="highlights.2.title">Misiones comerciales</p>
-        <p class="highlight-desc" data-i18n="highlights.2.desc">Relaciones institucionales con la Cámara de Comercio Hispano-Malasia</p>
-      </div>
-      <div class="highlight-item reveal">
-        <p class="highlight-title" data-i18n="highlights.3.title">Perfil multicultural</p>
-        <p class="highlight-desc" data-i18n="highlights.3.desc">He trabajado en distintos países, adaptándome a entornos y culturas diversas</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- SOBRE MÍ -->
-  <section class="section" id="sobre-mi">
-    <div class="wrap narrow">
-      <p class="section-kicker" data-i18n="about.kicker">Sobre mí</p>
-
-      <ul class="about-list reveal">
-        <li data-i18n="about.b1">Gestión de clientes y networking internacional — Oficina Económica y Comercial de España (ICEX), Kuala Lumpur</li>
-        <li data-i18n="about.b2">Experiencia laboral en entornos dinámicos e internacionales: España, Polonia, Malasia</li>
-        <li data-i18n="about.b3">IA aplicada a gestión de clientes y optimización de procesos — esta web se hizo en menos de 5 minutos con IA</li>
-        <li data-i18n="about.b4">Estilo de trabajo autónomo y orientado a resultados, con buena capacidad de trabajo en equipo</li>
-        <li data-i18n="about.b5">Fuera del trabajo: emprendimiento (programa Santander X Explorer) y deporte (surf, crossfit, windsurf, fútbol)</li>
-      </ul>
-    </div>
-  </section>
-
-  <!-- CONTACTO -->
-  <section class="section section-alt" id="contacto">
-    <div class="wrap narrow center">
-      <p class="section-kicker" data-i18n="contact.kicker">Hablemos</p>
-      <h2 data-i18n="contact.title">¿Tomamos un café (virtual)?</h2>
-      <p class="lede" data-i18n="contact.lede">
-        Si estás pensando en Malasia, negocios internacionales, o simplemente quieres charlar sobre
-        cómo la IA puede cambiar la forma de trabajar, escríbeme. Respondo siempre.
-      </p>
-      <div class="contact-links">
-        <a href="mailto:cperezrf@gmail.com">cperezrf@gmail.com</a>
-        <a href="https://www.linkedin.com/in/carlos-p%C3%A9rez-r%C3%B3denas-fern%C3%A1ndez/" target="_blank" rel="noopener">LinkedIn</a>
-      </div>
-    </div>
-  </section>
-
-</main>
-
-<footer class="site-footer">
-  <div class="wrap footer-inner">
-    <p data-i18n="footer.text">Carlos Pérez Ródenas · Kuala Lumpur</p>
-    <p class="footer-year">© <span id="year"></span></p>
-  </div>
-</footer>
-
-<script src="js/content.js"></script>
-<script src="js/main.js"></script>
-</body>
-</html>
+  <ul class="post-list">
+    {% for post in site.posts %}
+    <li>
+      <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%-d %b %Y" }}</time>
+      <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+    </li>
+    {% else %}
+    <li class="post-empty">Todavía no hay posts.</li>
+    {% endfor %}
+  </ul>
+</section>

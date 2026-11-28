@@ -6,6 +6,7 @@
 const translations = {
   en: {
     "nav.logo": "Carlos Pérez Ródenas",
+    "nav.blog": "Blog",
     "nav.about": "About",
     "nav.contact": "Contact",
 

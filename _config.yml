@@ -1,0 +1,23 @@
+title: Carlos Pérez Ródenas
+description: Notas sobre negocios internacionales, Malasia e inteligencia artificial aplicada al trabajo.
+author: Carlos Pérez Ródenas
+lang: es
+url: "https://carlosprf.github.io"
+baseurl: ""
+
+# Los posts viven en _posts/AAAA-MM-DD-titulo.md
+permalink: /:year/:month/:title/
+timezone: Asia/Kuala_Lumpur
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+# Archivos del repo que NO se publican en la web
+exclude:
+  - README.md
+  - ESCRIBIR-POSTS.md
+  - CONTENIDO-PENDIENTE.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor

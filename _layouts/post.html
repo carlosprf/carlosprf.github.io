@@ -1,0 +1,15 @@
+---
+layout: default
+---
+<article class="wrap narrow post">
+  <header class="post-header">
+    <p class="post-meta"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%-d/%m/%Y" }}</time></p>
+    <h1>{{ page.title }}</h1>
+  </header>
+
+  <div class="post-content">
+    {{ content }}
+  </div>
+
+  <p class="post-back"><a href="{{ '/' | relative_url }}">← Todos los posts</a></p>
+</article>

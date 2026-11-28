@@ -415,3 +415,62 @@ a:hover { color: var(--accent); }
     gap: 24px;
   }
 }
+
+/* ============================================
+   Blog: portada, lista de posts y artículo
+   ============================================ */
+.home { padding: 72px 24px 96px; }
+.home-title { font-size: clamp(2rem, 4.5vw, 2.8rem); margin-bottom: 0.4em; }
+.home-intro { color: var(--text-muted); font-size: 1.05rem; margin-bottom: 3rem; }
+
+.post-list { list-style: none; margin: 0; padding: 0; }
+.post-list li {
+  display: flex;
+  gap: 24px;
+  align-items: baseline;
+  padding: 14px 0;
+  border-top: 1px solid var(--border);
+}
+.post-list li:last-child { border-bottom: 1px solid var(--border); }
+.post-list time {
+  flex: 0 0 110px;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  font-variant-numeric: tabular-nums;
+}
+.post-list a { text-decoration: none; font-weight: 600; }
+.post-list a:hover { color: var(--accent); }
+.post-empty { color: var(--text-muted); }
+
+.post { padding: 72px 24px 96px; }
+.post-header { margin-bottom: 2.5rem; }
+.post-header h1 { font-size: clamp(1.9rem, 4.2vw, 2.6rem); }
+.post-meta { color: var(--text-muted); font-size: 0.9rem; margin-bottom: 0.6rem; }
+.post-content h2 { margin-top: 2em; }
+.post-content h3 { margin-top: 1.6em; }
+.post-content img { max-width: 100%; height: auto; border-radius: var(--radius); }
+.post-content blockquote {
+  margin: 1.5em 0;
+  padding: 0.2em 0 0.2em 1.2em;
+  border-left: 3px solid var(--accent);
+  color: var(--text-muted);
+}
+.post-content pre, .post-content code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.9em;
+}
+.post-content pre {
+  background: var(--bg-alt);
+  padding: 16px;
+  border-radius: var(--radius);
+  overflow-x: auto;
+}
+.post-content :not(pre) > code { background: var(--bg-alt); padding: 2px 6px; border-radius: 4px; }
+.post-back { margin-top: 3rem; }
+.post-back a { color: var(--text-muted); text-decoration: none; }
+.post-back a:hover { color: var(--accent); }
+
+@media (max-width: 560px) {
+  .post-list li { flex-direction: column; gap: 2px; }
+  .post-list time { flex-basis: auto; }
+}
